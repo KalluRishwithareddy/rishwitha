@@ -1,15 +1,48 @@
 <!DOCTYPE html>
-<html>
-
-<head></head>
-
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TraceBack | Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-    <h1>Hello</h1>
-    <p style="color:blue"> This is the first paragraph </p>
-    <p class="para"> This is the second paragraph </p>
-    <P class="para1"> This is the third paragraph </P>
-    <p>git add and git commit</p>
-    
-</body>
 
+    <header>
+        <h2>TRACEBACK</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#report">Report Item</a>
+            <a href="#matches">Matches</a>
+        </nav>
+    </header>
+
+    <main id="home">
+        <h1>Lost Something? Let's Find It.</h1>
+        <p>Smart Lost & Found Platform for Your Campus.</p>
+
+        <section class="actions">
+            <button onclick="showForm('lost')">Report Lost Item</button>
+            <button onclick="showForm('found')">Report Found Item</button>
+        </section>
+
+        <section id="report">
+            <h2>Report Your Item</h2>
+            <div id="formArea">
+                Select Lost or Found to continue.
+            </div>
+        </section>
+
+        <section id="matches">
+            <h2>Possible Matches</h2>
+            <div id="matchResults">No matches yet.</div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 TraceBack. Every Lost Item Deserves a Way Back.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
 </html>
